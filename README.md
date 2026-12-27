@@ -1,31 +1,33 @@
-# SitakoAuction
+<div dir="rtl">
 
-> Zero-dupe visual Auction House for Paper 1.20.1 with Buy-It-Now, Bid Auctions, Shulker Preview, Claim Box, and SQLite WAL.
+# SitakoAuction 🇮🇷
 
-**Version:** `1.0.0` · **Platform:** `Paper 1.20+` · **Java:** `17+` · **Source Files:** `21 main / 2 test`
+> پلاگین آکشن‌هاوس (حراجی) حرفه‌ای و ضددوپ برای Paper 1.20.1 با خرید فوری، مزایده، پیش‌نمایش شالکر و ذخیره SQLite WAL
+
+**نسخه:** `1.0.0` · **پلتفرم:** `Paper 1.20+` · **جاوا:** `17+` · **فایل‌های سورس:** `21 اصلی / 2 تست`
 
 ---
 
-## How It Works
+## نحوه کارکرد پلاگین
 
-Provides a Vault-integrated `/ah` marketplace backed by SQLite WAL transactions. Players list items for instant Buy-It-Now or timed bidding, inspect Shulker Box contents directly inside the GUI before buying, and collect won items or expired listings safely from their Claim Box—preventing duplication across restarts or disconnects.
+یک بازار آنلاین متصل به Vault با دستور `/ah` و دیتابیس ایمن SQLite WAL فراهم می‌کند. بازیکنان می‌توانند آیتم‌ها را برای خرید فوری یا مزایده زمان‌دار ثبت کنند، محتویات شالکر باکس را پیش از خرید داخل منو ببینند و آیتم‌های خریداری‌شده یا منقضی‌شده را با خیال راحت و بدون باگ دوپ از Claim Box تحویل بگیرند.
 
-## Key Features
+## ویژگی‌های کلیدی
 
-- Buy-It-Now listings and live timed Bid Auctions with Vault economy integration.
-- Interactive Shulker Box preview GUI before purchasing.
-- Safe Claim Box and SQLite WAL storage designed for zero-dupe item handling.
-- Category filters, sorting, search, and player listing management.
+- پشتیبانی از خرید فوری (Buy-It-Now) و مزایده زمان‌دار (Bid Auctions) متصل به Vault.
+- پیش‌نمایش کامل محتویات شالکر باکس قبل از خرید.
+- صندوق تحویل امن (Claim Box) و تراکنش‌های SQLite WAL کاملاً ضددوپ.
+- دسته‌بندی، جستجو، مرتب‌سازی و مدیریت آگهی‌های شخصی.
 
-## Commands
+## دستورات (Commands)
 
-| Command | Usage | Description |
+| دستور | نحوه استفاده | توضیح |
 | :--- | :--- | :--- |
 | `/ah` | `/ah [sell|browse|buy|search|claim|expired|my|bids|history|admin|reload]` | Open the Sitako Auction House or sell/browse/claim items |
 
-## Permissions
+## دسترسی‌ها (Permissions)
 
-| Permission Node | Default | Description |
+| نود دسترسی | پیش‌فرض | توضیح |
 | :--- | :---: | :--- |
 | `sitakoauction.use` | `true` | Browse and buy items on the Auction House |
 | `sitakoauction.sell` | `true` | List items for sale on the Auction House |
@@ -33,22 +35,28 @@ Provides a Vault-integrated `/ah` marketplace backed by SQLite WAL transactions.
 | `sitakoauction.limit.unlimited` | `op` | Unlimited active auction listings |
 | `sitakoauction.admin` | `op` | View global auction logs, force-cancel listings, and reload SitakoAuction |
 
-## Configuration & Integrations
+## تنظیمات و پیش‌نیازها
 
-- SQLite (`data.db` / WAL mode)
-- Vault API
-- Optional integrations: `Vault`, `SitakoEssentials`, `SitakoRanks`
-- `config.yml` sections: `prefix`, `economy`, `durations`, `limits`, `broadcasts`, `blacklisted-materials`
+- دیتابیس سبک و سریع **SQLite** (حالت WAL)
+- اتصال به **Vault API**
+- ادغام‌های اختیاری: `Vault`، `SitakoEssentials`، `SitakoRanks`
+- بخش‌های `config.yml`: `prefix`، `economy`، `durations`، `limits`، `broadcasts`، `blacklisted-materials`
 
-## Build & Installation
+## بیلد و نصب (Build & Install)
+
+</div>
 
 ```bash
 mvn clean package
 ```
 
-1. Copy the compiled JAR from `target/` into your server's `plugins/` folder.
-2. Restart the server to generate default configuration files.
+<div dir="rtl">
+
+1. فایل `.jar` ساخته‌شده را از پوشه `target/` به پوشه `plugins/` سرور خود منتقل کنید.
+2. سرور را ری‌استارت کنید تا فایل‌های تنظیمات پیش‌فرض ساخته شوند.
 
 ---
 
-*Part of the **TakoMC / Sitako** custom Minecraft plugin suite.*
+ساخته‌شده با ❤️ توسط **saeed1234** 🇮🇷 — توسعه‌دهنده پلاگین‌های اختصاصی ماینکرفت (**TakoMC / Sitako**)
+
+</div>
