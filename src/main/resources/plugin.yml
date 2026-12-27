@@ -1,0 +1,30 @@
+name: SitakoAuction
+version: '1.0.0'
+main: com.sitakoauction.SitakoAuctionPlugin
+api-version: '1.20'
+author: Sitako
+description: Zero-Dupe Visual Auction House (Buy-It-Now, Bid Auctions, Shulker Preview, Claim Box, SQLite WAL) for Paper 1.20.1
+softdepend: [Vault, SitakoEssentials, SitakoRanks]
+
+commands:
+  ah:
+    description: Open the Sitako Auction House or sell/browse/claim items
+    aliases: [auction, auctionhouse, ahouse]
+    usage: /ah [sell|browse|buy|search|claim|expired|my|bids|history|admin|reload]
+
+permissions:
+  sitakoauction.use:
+    description: Browse and buy items on the Auction House
+    default: true
+  sitakoauction.sell:
+    description: List items for sale on the Auction House
+    default: true
+  sitakoauction.bid:
+    description: Place bids on bid auctions
+    default: true
+  sitakoauction.limit.unlimited:
+    description: Unlimited active auction listings
+    default: op
+  sitakoauction.admin:
+    description: View global auction logs, force-cancel listings, and reload SitakoAuction
+    default: op

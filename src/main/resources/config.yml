@@ -1,0 +1,49 @@
+# ==============================================================================
+# SitakoAuction - Zero-Dupe Visual Auction House (Paper 1.20.1)
+# ==============================================================================
+
+prefix: "<dark_gray>[<gradient:#00FF5A:#FFD700><bold>SitakoAH</bold></gradient><dark_gray>]</dark_gray> "
+
+economy:
+  # Minimum & maximum allowed listing price
+  min-price: 10.0
+  max-price: 1000000000.0
+  # Default price prefilled in the interactive /ah sell GUI
+  default-sell-price: 5000.0
+  # Listing fee charged up-front when creating an auction (percent, 0 = free)
+  listing-fee-percent: 1.0
+  # Minimum listing fee when listing-fee-percent > 0
+  min-listing-fee: 5.0
+  # Sales tax deducted from seller payout on successful sale (percent, 0 = none)
+  sales-tax-percent: 2.0
+  # Minimum percentage increment for bid auctions (e.g. 5.0 = next bid must be >= +5%)
+  min-bid-increment-percent: 5.0
+  min-bid-increment-flat: 100.0
+
+durations:
+  # Available duration presets (hours) cycled in /ah sell GUI
+  presets-hours: [1, 6, 12, 24, 48, 72]
+  default-hours: 24
+  # Anti-snipe: if a bid is placed with fewer than X seconds left, extend timer to X seconds
+  anti-snipe-seconds: 30
+
+limits:
+  # Fallback active listing limit if player has no sitakoauction.limit.<N> permission
+  default-max-listings: 5
+  # Max hours a player can list for
+  max-duration-hours: 72
+
+broadcasts:
+  # Broadcast high-value listings to the server (0 = disabled)
+  high-value-threshold: 250000.0
+
+# Materials blocked from being listed on the Auction House
+blacklisted-materials:
+  - BARRIER
+  - BEDROCK
+  - COMMAND_BLOCK
+  - CHAIN_COMMAND_BLOCK
+  - REPEATING_COMMAND_BLOCK
+  - STRUCTURE_BLOCK
+  - DEBUG_STICK
+  - KNOWLEDGE_BOOK
